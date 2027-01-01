@@ -101,8 +101,8 @@ w(4,'Passt dir Dienstag?','Donnerstag wäre super, ach nein, da ist Elternabend.
  'Der Handgriff, 30 Minuten','Ein erstes Gespräch, das sich nicht nach Verkaufen anfühlt.',
  [('Die ersten 5 Minuten: ankommen.','Frag: „Was hat dich dazu gebracht, dich gerade jetzt zu melden?“ Und dann lass die Person ausreden.'),('Die nächsten 15 Minuten: verstehen.','„Was hast du schon versucht?“ und „Was wäre anders, wenn das gelöst ist?“ Mit diesen beiden Fragen kommst du weit.'),('Dann 5 Minuten: dein Vorschlag.','Sag in zwei, drei Sätzen, wie du helfen würdest, wie lange es dauert und was es kostet.'),('Die letzten 5 Minuten: festmachen.','Vereinbart, wie es weitergeht, am besten mit Datum. Wenn du nicht die richtige Person bist, sag auch das. So etwas spricht sich herum.')],
  [('Ein Satz für den Zettel neben dem Bildschirm','„Erst fragen, dann zuhören, dann vorschlagen.“')],
- ['Deine Buchungsseite in Studio Pro ist mit deinem Google Kalender verbunden. Wer einen Termin möchte, sieht, wann du frei bist, und trägt sich selbst ein.'],
- 'Zu meiner Buchungsseite','/','Ab jetzt bekommst du jeden Donnerstag „Reichlich Ideen“ von uns, jedes Mal mit einem Handgriff zum Ausprobieren.')
+ ['Mit Pro bekommst du eine Buchungsseite, die mit deinem Google Kalender verbunden ist. Wer einen Termin möchte, sieht, wann du frei bist, und trägt sich selbst ein.'],
+ 'Pro ansehen','/pricing','Ab jetzt bekommst du jeden Donnerstag „Reichlich Ideen“ von uns, jedes Mal mit einem Handgriff zum Ausprobieren.')
 if __name__=='__main__':
     import hashlib
     from playwright.sync_api import sync_playwright
