@@ -6,7 +6,7 @@ RAW='https://raw.githubusercontent.com/HIGHERPlan/social-assets/main/mail/aufbau
 B='/home/claude/welt/bilder/'; F='font-family:Helvetica,Arial,sans-serif;'; G="font-family:Georgia,'Times New Roman',serif;font-style:italic;"
 line=lambda n:'<span style="border-bottom:3px solid #0b0b0d;">'+'&nbsp;'*n+'</span>'
 p=lambda t,mb=22:f'<p class="t" style="margin:0 0 {mb}px 0;{F}font-size:19px;line-height:31px;color:#1d1d20;">{t}</p>'
-TIMA=('Tima','Team Studio Pro'); DENNIS=('Dennis','Gründer von Studio Pro')
+TIMA=DENNIS=('Dein Team von Studio Pro','')
 def url(pfad,camp,cont): return f'https://pro.systhetiq.com{pfad}?utm_source=brevo&utm_medium=email&utm_campaign={camp}&utm_content={cont}'
 SATZ=f'Ich helfe {line(12)} dabei, {line(16)}.'
 M={
@@ -17,29 +17,29 @@ M={
  nach=['Zwei Lücken. Mehr brauchst du heute nicht. Kein Logo, keinen Fünfjahresplan.','Füll sie aus, und Studio Pro macht daraus deine Positionierung und deine erste Website. Kostenlos.'],
  knopf='Meinen Satz aufschreiben',link=url('/','reichlich-ideen','2027-01-07'),schluss='Und wenn dich das nächste Mal jemand fragt, hast du etwas zum Zeigen.',wer=DENNIS,ps='Nächsten Donnerstag: der Moment, in dem du deinen Preis sagst und es kurz still wird.'),
 'w1':dict(bild='welt-n-newyork.png',top=.12,alt='Eine junge Frau mit dem Handy in der Hand zeigt jemandem den Weg',
- betreff='Steht sie in deinen Notizen?',pre='Zwischen der Einkaufsliste und einem WLAN-Passwort.',h=('Steht sie<br>in deinen ','Notizen?',''),
- text=['Deine Idee. Irgendwo zwischen der Einkaufsliste und einem WLAN-Passwort.','Vielleicht auch nur in deinem Kopf, da ist es ähnlich voll.','Dort ist sie sicher. Aber dort findet sie auch niemand.'],
- kern='Schön, dass du da bist. Holen wir sie raus.',kl='Ein Satz genügt:',karte=SATZ,
- nach=['Er muss nicht schön sein. Er muss nur dastehen.','Studio Pro macht daraus deine Positionierung und deine erste Website. Kostenlos.'],
- knopf='Meine Idee rausholen',link=url('/','ebook-willkommen','w1'),schluss=None,wer=TIMA,ps='Nächste Woche schreibt dir Dennis. Über den Berg zwischen einer Idee und dem ersten Kunden.'),
+ betreff='Steht sie in deinen Notizen?',pre='Gleich unter dem WLAN-Passwort der letzten Ferienwohnung.',h=('Steht sie<br>in deinen ','Notizen?',''),
+ text=['Bei vielen liegt die Geschäftsidee im Handy, irgendwo zwischen der Einkaufsliste und dem WLAN-Passwort der letzten Ferienwohnung.','Du hast dir unser E-Book geholt, also gibt es bei dir vermutlich auch so eine Notiz. Vielleicht ist sie schon drei Jahre alt. Das macht nichts.'],
+ kern='Such sie heute mal raus.',kl='Und dann schreib sie so um:',karte=SATZ,
+ nach=['Wenn der Satz holprig klingt, lass ihn holprig. Hauptsache, jemand anderes versteht, worum es geht.','In Studio Pro machst du daraus deine Positionierung und deine erste Website. Das kostet nichts.'],
+ knopf='Meine Idee rausholen',link=url('/','ebook-willkommen','w1'),schluss=None,wer=TIMA,ps='Nächste Woche schreiben wir dir, warum so eine Idee abends besser aussieht als morgens.'),
 'w2':dict(bild='welt-n-kapstadt.png',top=.14,alt='Zwei Menschen setzen eine junge Pflanze in die Erde, hinter ihnen ein Berg',
- betreff='Abends ist sie glasklar',pre='Und am nächsten Morgen kommt der Alltag.',h=('Abends ist<br>sie ','glasklar.',''),
- text=['Am nächsten Morgen kommt der Alltag, und deine Idee rutscht wieder nach hinten.','Das liegt nicht an ihr. Zwischen einer Idee und dem ersten Kunden liegt ein Berg, den einem niemand erklärt.','Ich kenne ihn. Ich bin ihn selbst hochgegangen, und es war teuer: Geld, Zeit, Nerven. Und irgendwo auf dem Weg kommt leise diese Frage:'],
+ betreff='Abends ist sie glasklar',pre='Um elf auf dem Sofa steht der ganze Plan.',h=('Abends ist<br>sie ','glasklar.',''),
+ text=['Um elf auf dem Sofa weißt du genau, wie dein Angebot heißt, was es kostet und wer es kauft. Am nächsten Morgen ist die Milch alle, das Telefon klingelt, und von dem Plan ist noch ein halber Satz übrig.','Wir kennen das gut. Auf dem Weg von der Idee zum ersten Kunden haben wir selbst einiges an Zeit, Geld und Nerven gelassen. Und irgendwo unterwegs kam dann auch noch diese Frage dazu:'],
  kern=None,kl='Vielleicht kennst du sie:',karte='„Wer bin ich, dass mir dafür jemand Geld gibt?“',
- nach=['Meine Antwort: Jemand, der schon kann, was anderen noch schwerfällt.','Den Mut nimmt dir niemand ab. Aber einen großen Teil vom Berg. Dafür haben wir Studio Pro gebaut.'],
- knopf='Den ersten Schritt gehen',link=url('/','ebook-willkommen','w2'),schluss=None,wer=DENNIS,ps='Nächste Woche: warum ich überall dasselbe Passwort hatte.'),
+ nach=['Du bist jemand, der etwas kann, womit andere sich schwertun. Für den ersten Kunden reicht das.','Fang mit deiner Positionierung an, also damit, wem du hilfst und wobei. Website, Kurs und Kasse kommen danach, alles in Studio Pro.'],
+ knopf='Mit der Positionierung anfangen',link=url('/','ebook-willkommen','w2'),schluss=None,wer=DENNIS,ps='Nächste Woche zeigen wir dir unsere alte Tool-Sammlung. Alle mit demselben Passwort.'),
 'w3':dict(bild='welt-n-berlin-coachin.png',top=.13,alt='Eine Coachin nimmt in einem hellen Raum ein Kursvideo auf',
- betreff='Ich hatte überall dasselbe Passwort',pre='Sonst wäre ich durcheinandergekommen.',h=('Überall<br>dasselbe ','Passwort.',''),
- text=['Eine Plattform für meine Kurse. Ein eigenes Tool für Termine. Dazu noch ein paar andere.','Zusammen über 100 Euro im Monat. Keins wusste vom anderen. Und überall dasselbe Passwort, weil ich sonst durcheinandergekommen wäre.'],
- kern='Genau deshalb gibt es Studio Pro.',kl='Für deinen Kurs brauchst du zuerst nur das:',karte=f'Danach kannst du {line(20)}.',
- nach=['Dieser Satz sagt mehr als jede Modulliste.','Mit Pro legst du den Kurs an, verkaufst ihn über deine eigene Kasse, und wer kauft, landet direkt in deinem Lernbereich. Ein Ort, ein Passwort.'],
- knopf='So hängt es zusammen',link=url('/pricing','ebook-willkommen','w3'),schluss=None,wer=DENNIS,ps='Nächste Woche schreibt dir Tima. Es geht um Dienstag. Oder Mittwoch. Oder doch Donnerstag.'),
+ betreff='Wir hatten überall dasselbe Passwort',pre='Bitte nicht nachmachen.',h=('Überall<br>dasselbe ','Passwort.',''),
+ text=['Wir hatten eine Plattform für die Kurse, ein Tool für die Termine und dazu noch ein paar andere. Zusammen waren das über 100 Euro im Monat.','Das Passwort war überall dasselbe, weil wir sonst durcheinandergekommen wären. Bitte nicht nachmachen.'],
+ kern='Heute liegt das alles an einem Ort, und der heißt Studio Pro.',kl='Falls du über einen Kurs nachdenkst, fang hiermit an:',karte=f'Danach kannst du {line(20)}.',
+ nach=['Sobald du diesen Satz zu Ende schreiben kannst, weißt du auch, was in den Kurs gehört und was du weglassen darfst.','Mit Pro legst du den Kurs an und verkaufst ihn über deine eigene Kasse. Wer kauft, landet direkt in deinem Lernbereich.'],
+ knopf='Pro ansehen',link=url('/pricing','ebook-willkommen','w3'),schluss=None,wer=DENNIS,ps='Nächste Woche geht es um einen Termin, für den es fünf Mails gebraucht hat.'),
 'w4':dict(bild='welt-09-stockholm.jpg',top=.14,alt='Zwei Menschen sitzen mit Kaffee auf einem Sofa und reden',
- betreff='Passt dir Dienstag?',pre='Dienstag geht nicht. Mittwoch erst ab vier.',h=('Passt dir<br>','Dienstag?',''),
- text=['Dienstag geht nicht. Mittwoch erst ab vier. Donnerstag wäre super. Ach nein, doch nicht.','Fünf Mails später steht ein Termin. Und über das, worum es eigentlich geht, habt ihr noch kein Wort gesprochen.'],
- kern='Schick beim nächsten Mal einfach einen Link.',kl='Ein Handgriff für diese Woche:',karte='Zwei feste Zeitfenster. Mehr gibst du nicht frei.',
- nach=['Das schützt deine Zeit, und deine Kunden müssen nicht raten.','In Studio Pro bekommst du dafür eine Buchungsseite, verbunden mit deinem Google Kalender. Deine Kunden sehen, wann du frei bist, und buchen selbst.'],
- knopf='Zu meiner Buchungsseite',link=url('/','ebook-willkommen','w4'),schluss=None,wer=TIMA,ps='Ab jetzt kommt jeden Donnerstag „Reichlich Ideen“ zu dir.'),
+ betreff='Passt dir Dienstag?',pre='Donnerstag wäre super, ach nein, da ist Elternabend.',h=('Passt dir<br>','Dienstag?',''),
+ text=['„Dienstag geht leider nicht, Mittwoch erst ab vier. Donnerstag wäre super, ach nein, da ist Elternabend.“','Nach der fünften Mail steht der Termin. Worum es in dem Gespräch gehen soll, weißt du bis dahin immer noch nicht.'],
+ kern='Mit einem Buchungslink sparst du dir das.',kl='Für den Anfang reicht das:',karte='Gib zwei feste Zeitfenster pro Woche frei.',
+ nach=['Dann hast du deine Gespräche beisammen und den Rest der Woche Ruhe zum Arbeiten.','Deine Buchungsseite in Studio Pro ist mit deinem Google Kalender verbunden. Wer einen Termin möchte, sieht, wann du frei bist, und trägt sich selbst ein.'],
+ knopf='Zu meiner Buchungsseite',link=url('/','ebook-willkommen','w4'),schluss=None,wer=TIMA,ps='Ab jetzt bekommst du jeden Donnerstag „Reichlich Ideen“ von uns.'),
 }
 def html(k,m,img):
     n,r=m['wer']; h=m['h']
